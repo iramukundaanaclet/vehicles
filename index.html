@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link src="./style.css" rel="stylesheet">
+<title>ANACLET| Vehicles, Spare Parts & Auto Electronics</title>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="navbar">
+    <div class="logo">ENGINEER ANACLET</div>
+    <ul class="nav-links">
+        <li><a href="#Home">Home</a></li>
+      <li><a href="#vehicles">Vehicles</a></li>
+      <li><a href="#spares">Spare Parts</a></li>
+      <li><a href="#electronics">Auto Electronics</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Vehicles, Spare Parts & Auto Electronics</h1>
+    <p>Your trusted platform to publish and find vehicles, spare parts, and vehicle electrical & electronic systems.</p>
+    <button>Explore Products</button>
+  </div>
+</div>
+
+<!-- VEHICLES -->
+<section id="vehicles">
+  <h2 class="section-title">Vehicles</h2>
+  <p class="section-sub">Browse and publish vehicles</p>
+  <div class="grid">
+    <div class="card">
+      <img src="images/Screenshot (1).png">
+      <div class="card-body"><h3>Toyota Hilux</h3><p>Strong & reliable pickup</p></div>
+    </div>
+    <div class="card">
+      <img src="images/Screenshot (1).png">
+      <div class="card-body"><h3>Sedan Car</h3><p>Comfort & efficiency</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPARE PARTS -->
+<section id="spares">
+  <h2 class="section-title">Spare Parts</h2>
+  <p class="section-sub">Quality vehicle spare parts</p>
+  <div class="grid">
+    <div class="card"><div class="card-body"><h3>Brake System</h3><p>Discs, pads, ABS parts</p></div></div>
+    <div class="card"><div class="card-body"><h3>Engine Parts</h3><p>Pistons, filters, belts</p></div></div>
+    <div class="card"><div class="card-body"><h3>Suspension</h3><p>Shock absorbers, joints</p></div></div>
+  </div>
+</section>
+
+<!-- ELECTRICAL & ELECTRONICS -->
+<section id="electronics">
+  <h2 class="section-title">Auto Electrical & Electronic Systems</h2>
+  <p class="section-sub">Modern vehicle electrical and electronic solutions</p>
+  <div class="grid">
+    <div class="card"><div class="card-body"><h3>ECU Systems</h3><p>Engine control units</p></div></div>
+    <div class="card"><div class="card-body"><h3>Battery & Charging</h3><p>Alternators, batteries</p></div></div>
+    <div class="card"><div class="card-body"><h3>Sensors</h3><p>ABS, temperature, O2 sensors</p></div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-content">
+    <div class="footer-left">
+      <h3>ENGINEER ANACLET</h3>
+      <p>Vehicles • Spare Parts • Auto Electronics</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="mailto:info@autotech.com" class="social email" title="Email">@</a>
+      <a href="#" class="social whatsapp" title="WhatsApp">💬</a>
+      <a href="#" class="social instagram" title="Instagram">📷</a>
+      <a href="#" class="social facebook" title="Facebook">f</a>
+      <a href="#" class="social twitter" title="X / Twitter">𝕏</a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<style>
+:root{
+  --primary:#0f4c81;
+  --secondary:#111827;
+  --accent:#f97316;
+  --light:#f5f7fb;
+  --text:#374151;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+  background:var(--light);
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  background:var(--secondary);
+  color:white;
+}
+
+.navbar{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 20px;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:bold;
+  color:var(--accent);
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:#e5e7eb;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:var(--accent);
+}
+
+/* HERO */
+.hero{
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('https://images.unsplash.com/1601924582975-7d3c6b5f6a5d?auto=format&fit=crop&w=1200&q=60');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  min-height:85vh;
+  display:flex;
+  align-items:center;
+}
+
+.hero-content{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:20px;
+  max-width:650px;
+}
+
+.hero button{
+  margin-top:25px;
+  padding:14px 28px;
+  border:none;
+  background:var(--accent);
+  color:white;
+  font-size:16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+.section-title{
+  font-size:34px;
+  color:var(--primary);
+  margin-bottom:15px;
+}
+
+.section-sub{
+  color:#6b7280;
+  margin-bottom:40px;
+}
+
+/* CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-body{
+  padding:20px;
+}
+
+.card-body h3{
+  color:var(--primary);
+  margin-bottom:8px;
+}
+
+/* FOOTER */
+footer{
+  background:#0b1220;
+  color:#e5e7eb;
+  padding:40px 20px;
+}
+
+.footer-content{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.footer-left h3{
+  color:var(--accent);
+  margin-bottom:8px;
+}
+
+.footer-social{
+  display:flex;
+  gap:12px;
+}
+
+.social{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 6px 15px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.social:hover{
+  transform:translateY(-4px) scale(1.05);
+}
+
+/* BRAND COLORS */
+.email{background:#ef4444;}
+.whatsapp{background:#25d366;}
+.instagram{background:radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5);} 
+.facebook{background:#1877f2;} 
+.twitter{background:#000000;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
